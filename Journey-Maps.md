@@ -4,6 +4,6 @@
 * **And:** Marshall is with Kelly for 5-10 mins
 * **When:** Kelly shows Marshall the app
 * **Then:**
-* Kelly and Marshall create a profile for Marshall.
-* Kelly and Marshall identify Marshall's preferences.
-* Marshall attends a follow-up workshop.
+  * Kelly and Marshall create a profile for Marshall.
+  * Kelly and Marshall identify Marshall's preferences.
+  * Marshall attends a follow-up workshop.
