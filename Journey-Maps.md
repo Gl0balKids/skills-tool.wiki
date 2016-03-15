@@ -7,3 +7,7 @@
   * Kelly and Marshall create a profile for Marshall.
   * Kelly and Marshall identify Marshall's preferences.
   * Marshall attends a follow-up workshop.
+
+
+
+![985b4789-4c4a-46b1-b584-ff05596a38e6](https://cloud.githubusercontent.com/assets/535012/13782052/e8e09e52-ea9b-11e5-8929-9056605b2cef.jpg)
